@@ -1,23 +1,36 @@
 .hero {
-    background-image: url("../img/hero.jpg");
+    background-image: url("../img/red.jpg");
     background-size: cover;
     background-position: center;
-    height: 500px;
+    height: 80vh;
     text-align: center;
     padding-top: 30px;
+    margin-top: 40px;
+    border-radius: 50px;
+
 }
 h1{font-size: 60px;
-
+color: #ffffff;
 }
 
 .mesaia{
     width: 100%;
+    border-radius: 50px;
 
 }
 p{font-size: 30px;
 
 }
 .second-section{
-    background-color: darkred;
+    
+    margin-top: 40px;
 
 }
+.thirdimg {
+     width: 100%;
+    border-radius: 50px;
+}
+body {
+    background-color: #ffc2c2;
+}
+    
