@@ -1,0 +1,23 @@
+.hero {
+    background-image: url("../img/hero.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+    text-align: center;
+    padding-top: 30px;
+}
+h1{font-size: 60px;
+
+}
+
+.mesaia{
+    width: 100%;
+
+}
+p{font-size: 30px;
+
+}
+.second-section{
+    background-color: darkred;
+
+}
